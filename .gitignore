@@ -1,0 +1,17 @@
+# Simulation output
+*.vvp
+*.vcd
+*.fst
+*.log
+*.wlf
+
+# ModelSim / QuestaSim
+/work/
+/lrsa_work/
+/transcript
+/modelsim.ini
+
+# Local editor and Windows files
+/.vscode/
+Thumbs.db
+Desktop.ini
